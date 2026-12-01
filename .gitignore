@@ -1,0 +1,6 @@
+# 로컬 전용 파일 — 절대 커밋하지 않아요
+.dashboard-pass
+*.key
+*.secret
+.env
+.DS_Store
